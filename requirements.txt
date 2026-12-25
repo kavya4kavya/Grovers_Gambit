@@ -1,0 +1,5 @@
+streamlit
+qiskit==2.6.3
+qiskit-aer
+numpy
+pandas
